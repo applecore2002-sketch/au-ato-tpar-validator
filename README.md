@@ -30,3 +30,11 @@ npm test
 ## Scope & Honest Boundaries
 
 - Offline format validator and `TPAR.C01` generator only; does not act as a registered BAS/Tax Agent and does not connect to the ABR live lookup API or ATO SBR directly. Validate your generated file in ATO Online Services for Business File Transfer before the 28 August deadline.
+
+## Homebrew Install for macOS / Linux (v1.1.0)
+
+```bash
+brew tap applecore2002-sketch/tools
+brew install applecore2002-sketch/tools/au-ato-tpar-validator
+au-ato-tpar-check --abn 51824753556
+```
